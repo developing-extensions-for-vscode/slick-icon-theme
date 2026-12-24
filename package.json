@@ -1,0 +1,47 @@
+{
+  "name": "slick-icon-theme",
+  "displayName": "Slick Icon Theme",
+  "description": "Transforme a aparência do seu ambiente de desenvolvimento com o 'Slick Icon Theme'. Este conjunto de ícones cuidadosamente projetado oferece uma abordagem simplificada e descomplicada para personalizar a aparência do Visual Studio Code. Com uma variedade de ícones intuitivos e limpos, você pode dar um toque elegante e moderno ao seu ambiente de programação",
+  "version": "0.0.2",
+  "publisher": "EstevamSouza",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "icon": "marketplace-icon.png",
+  "galleryBanner": {
+    "color": "#4c4c4c",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/slick-icon-theme.git"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "bugs": {
+    "url": "https://github.com/estevam5s/slick-icon-theme/issues"
+  },
+  "homepage": "https://github.com/estevam5s/slick-icon-theme#readme",
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "easy-icons",
+        "label": "Easy icon theme",
+        "path": "./icon-assignments.json"
+      }
+    ]
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  }
+}
